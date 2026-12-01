@@ -10,3 +10,11 @@ Thumbs.db
 
 # Geçici Word dosyaları
 ~$*.docx
+
+# Node & Angular build çıktıları
+node_modules/
+.angular/
+dist/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
